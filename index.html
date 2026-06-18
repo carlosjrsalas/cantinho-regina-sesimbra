@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#E8826A">
+<title>Cantinho da Regina — Sesimbra · Pequenos-almoços com vista</title>
+<meta name="description" content="Café caseiro em Sesimbra. Brunch, vegan, gluten-free. Terraço com vista para a praia. Rua Heliodoro Salgado 1G.">
+
+<meta property="og:title" content="Cantinho da Regina — Sesimbra">
+<meta property="og:description" content="Pequenos-almoços, brunch e doces caseiros com vista para a praia. 4,8★ no Google · 729 avaliações.">
+<meta property="og:type" content="restaurant.restaurant">
+<meta property="og:locale" content="pt_PT">
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":["Restaurant","CafeOrCoffeeShop"],
+  "name":"Cantinho da Regina",
+  "image":"https://images.unsplash.com/photo-1495474472287-4d71bcdd2085",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"Rua Heliodoro Salgado, 1G",
+    "addressLocality":"Sesimbra",
+    "postalCode":"2970-760",
+    "addressCountry":"PT"
+  },
+  "telephone":"+351212235182",
+  "servesCuisine":["Pequeno-almoço","Brunch","Vegan","Doces"],
+  "priceRange":"€€",
+  "acceptsReservations":"True",
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","reviewCount":"729"}
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..700,0..100,0..1&family=Inter:wght@400;500;600;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --coral:#E8826A;
+  --coral-dark:#C56450;
+  --salvia:#98A88E;
+  --salvia-dark:#6F8567;
+  --areia:#F4EBD9;
+  --osso:#FBF8F1;
+  --mar:#4A6B7A;
+  --carvao:#2A2520;
+  --carvao-claro:#5C544C;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:'Inter',-apple-system,sans-serif;
+  background:var(--osso);
+  color:var(--carvao);
+  line-height:1.6;
+  font-weight:400;
+  font-size:17px;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+
+.serif{font-family:'Fraunces',Georgia,serif;font-variation-settings:"opsz" 144,"SOFT" 50}
+.hand{font-family:'Caveat',cursive}
+
+h1.display{
+  font-family:'Fraunces',Georgia,serif;
+  font-variation-settings:"opsz" 144,"wght" 400,"SOFT" 80,"WONK" 1;
+  font-weight:400;
+  font-size:clamp(56px,12vw,140px);
+  line-height:.95;
+  letter-spacing:-.02em;
+}
+h1.display em{font-style:italic;color:var(--coral);font-variation-settings:"opsz" 144,"wght" 400,"SOFT" 100}
+
+h2.section-title{
+  font-family:'Fraunces',Georgia,serif;
+  font-variation-settings:"opsz" 80,"wght" 400,"SOFT" 50;
+  font-size:clamp(40px,7vw,72px);
+  line-height:1;
+  letter-spacing:-.015em;
+}
+h2.section-title em{font-style:italic;color:var(--coral)}
+
+.eyebrow{
+  font-family:'Inter';
+  font-size:11px;
+  letter-spacing:.28em;
+  text-transform:uppercase;
+  font-weight:600;
+  color:var(--coral);
+}
+
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+section{padding:96px 0;position:relative}
+@media(max-width:640px){section{padding:72px 0}}
+
+/* NAV */
+nav.top{
+  position:fixed;top:0;left:0;right:0;z-index:50;
+  background:rgba(251,248,241,.92);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  padding:14px 24px;
+  border-bottom:1px solid rgba(42,37,32,.06);
+}
+nav.top .row{display:flex;justify-content:space-between;align-items:center;max-width:1240px;margin:0 auto}
+nav.top .brand{
+  font-family:'Fraunces',serif;
+  font-variation-settings:"opsz" 80,"wght" 500;
+  font-size:22px;
+  letter-spacing:-.01em;
+}
+nav.top .brand em{color:var(--coral);font-style:italic}
+nav.top .links{display:flex;gap:24px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600}
+nav.top .links a{opacity:.65;transition:opacity .2s,color .2s}
+nav.top .links a:hover{opacity:1;color:var(--coral)}
+@media(max-width:760px){nav.top .links{display:none}}
+
+/* HERO */
+.hero{
+  min-height:100svh;
+  display:flex;flex-direction:column;justify-content:center;
+  padding:120px 24px 60px;
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(ellipse 120% 60% at 50% 100%,rgba(232,130,106,.18),transparent 60%),
+    linear-gradient(180deg,var(--osso) 0%,var(--areia) 100%);
+}
+.hero .inner{max-width:1240px;margin:0 auto;width:100%;position:relative;z-index:1}
+.hero .meta{display:flex;align-items:center;gap:14px;margin-bottom:28px;flex-wrap:wrap}
+.hero .lang{
+  background:var(--coral);color:var(--osso);
+  padding:5px 12px;
+  font-size:10px;letter-spacing:.25em;text-transform:uppercase;font-weight:700;
+  border-radius:99px;
+}
+.hero .rating-link{
+  display:inline-flex;align-items:center;gap:10px;
+  border-bottom:1px solid transparent;transition:border-color .2s;
+}
+.hero .rating-link:hover{border-color:var(--coral)}
+.hero .stars{color:var(--coral);font-size:14px;letter-spacing:.08em}
+.hero .rating-text{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;opacity:.75}
+
+.hero h1{margin-bottom:14px}
+.hero .subtitle{
+  font-family:'Fraunces';
+  font-variation-settings:"opsz" 80,"wght" 300;
+  font-style:italic;
+  font-size:clamp(20px,3vw,28px);
+  color:var(--carvao-claro);
+  margin-bottom:14px;
+  letter-spacing:-.005em;
+}
+.hero .lead{
+  font-size:18px;line-height:1.6;
+  max-width:540px;
+  color:var(--carvao-claro);
+  margin-bottom:40px;
+}
+.hero .actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+
+/* BOTÕES */
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:16px 26px;
+  font-family:'Inter';
+  font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;
+  border:0;
+  background:var(--carvao);color:var(--osso);
+  transition:transform .15s,background .2s;
+  border-radius:99px;cursor:pointer;
+}
+.btn:hover{background:var(--coral);transform:translateY(-1px)}
+.btn.coral{background:var(--coral)}
+.btn.coral:hover{background:var(--coral-dark);color:var(--osso)}
+.btn.outline{
+  background:transparent;color:var(--carvao);
+  border:1.5px solid var(--carvao);
+}
+.btn.outline:hover{background:var(--carvao);color:var(--osso);border-color:var(--carvao)}
+.btn.wa{background:#25D366;color:#000}
+.btn.wa:hover{background:#1FB855;color:#fff}
+.btn svg{width:18px;height:18px}
+
+/* TODAY */
+.today{background:var(--areia);padding:96px 24px}
+.today .head{margin-bottom:48px;display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:16px}
+.today .head-left .hand{
+  font-size:32px;color:var(--coral);transform:rotate(-2deg);display:inline-block;margin-bottom:6px;
+}
+.today .specials{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:24px;
+}
+@media(max-width:900px){.today .specials{grid-template-columns:1fr}}
+.special{
+  background:var(--osso);
+  padding:32px 28px;
+  position:relative;
+  border:1px solid rgba(42,37,32,.08);
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.special:hover{transform:translateY(-4px);box-shadow:0 20px 40px -20px rgba(42,37,32,.15)}
+.special .day{
+  font-family:'Fraunces';font-variation-settings:"opsz" 80,"wght" 500;
+  font-style:italic;
+  color:var(--salvia-dark);
+  font-size:18px;
+  margin-bottom:14px;
+}
+.special h3{
+  font-family:'Fraunces';font-variation-settings:"opsz" 60,"wght" 500;
+  font-size:24px;line-height:1.2;margin-bottom:8px;
+}
+.special h3 .en{
+  display:block;font-size:14px;font-style:italic;color:var(--salvia-dark);
+  font-variation-settings:"opsz" 60,"wght" 400;
+  margin-top:4px;font-weight:400;
+}
+.special p{font-size:15px;line-height:1.55;color:var(--carvao-claro)}
+.special .preco{
+  margin-top:16px;padding-top:14px;
+  border-top:1px dashed rgba(42,37,32,.18);
+  display:flex;justify-content:space-between;align-items:center;
+}
+.special .preco .val{
+  font-family:'Fraunces';font-variation-settings:"opsz" 60,"wght" 500;
+  font-size:22px;color:var(--coral);
+}
+.special .badges{display:flex;gap:6px}
+.special .badge{
+  font-size:9px;letter-spacing:.15em;text-transform:uppercase;font-weight:700;
+  padding:3px 8px;
+  background:var(--salvia);color:var(--osso);
+  border-radius:99px;
+}
+
+/* MENU PRINCIPAL */
+.menu{background:var(--osso);padding:96px 24px}
+.menu .head{text-align:center;margin-bottom:56px}
+.menu .grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:64px;
+  max-width:980px;margin:0 auto;
+}
+@media(max-width:760px){.menu .grid{grid-template-columns:1fr;gap:48px}}
+.menu .group h3{
+  font-family:'Fraunces';font-variation-settings:"opsz" 60,"wght" 500;
+  font-size:28px;font-style:italic;
+  color:var(--coral);
+  margin-bottom:24px;
+  padding-bottom:14px;
+  border-bottom:2px solid var(--coral);
+}
+.menu .item{
+  display:flex;justify-content:space-between;gap:16px;
+  padding:14px 0;
+  border-bottom:1px dashed rgba(42,37,32,.15);
+}
+.menu .item:last-child{border-bottom:0}
+.menu .item .nome{font-weight:500;font-size:17px}
+.menu .item .nome em{
+  display:block;
+  font-family:'Fraunces';font-variation-settings:"opsz" 14,"wght" 400;
+  font-style:italic;
+  font-size:13px;
+  color:var(--carvao-claro);
+  font-weight:400;
+  margin-top:2px;
+}
+.menu .item .preco{
+  font-family:'Fraunces';font-variation-settings:"opsz" 60,"wght" 500;
+  color:var(--coral);font-size:18px;white-space:nowrap;
+}
+
+/* TERRACE */
+.terrace{
+  padding:120px 24px;
+  background:var(--mar);
+  color:var(--osso);
+  position:relative;overflow:hidden;
+}
+.terrace::before{
+  content:'';position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse 80% 50% at 20% 20%,rgba(232,130,106,.18),transparent 50%),
+    radial-gradient(ellipse 80% 50% at 80% 80%,rgba(152,168,142,.15),transparent 50%);
+}
+.terrace .inner{max-width:1240px;margin:0 auto;position:relative;z-index:1}
+.terrace .top{
+  display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;
+  margin-bottom:48px;
+}
+@media(max-width:760px){.terrace .top{grid-template-columns:1fr}}
+.terrace h2{color:var(--osso)}
+.terrace h2 em{color:var(--coral);font-style:italic}
+.terrace .eyebrow{color:var(--coral);opacity:.95}
+.terrace .prose{font-size:18px;line-height:1.7;opacity:.9}
+.terrace .prose p+p{margin-top:14px}
+
+.terrace .gallery{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:8px;
+}
+.terrace .gallery .pic{position:relative;overflow:hidden;aspect-ratio:1/1;background:rgba(0,0,0,.15)}
+.terrace .gallery .pic img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.terrace .gallery .pic:hover img{transform:scale(1.05)}
+.terrace .gallery .pic:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:1/1}
+@media(max-width:640px){.terrace .gallery{grid-template-columns:repeat(2,1fr)}.terrace .gallery .pic:first-child{grid-column:span 2;grid-row:span 1;aspect-ratio:2/1}}
+
+/* INFO BILINGUE */
+.bilingue{background:var(--areia);padding:96px 24px}
+.bilingue .grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:48px;
+  max-width:1100px;margin:0 auto;
+}
+@media(max-width:760px){.bilingue .grid{grid-template-columns:1fr}}
+.bilingue .col{
+  background:var(--osso);
+  padding:48px 36px;
+  position:relative;
+}
+.bilingue .col .flag{
+  position:absolute;top:-16px;left:36px;
+  background:var(--carvao);color:var(--osso);
+  padding:6px 14px;
+  font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;
+  border-radius:99px;
+}
+.bilingue .col.en .flag{background:var(--coral)}
+.bilingue h3{
+  font-family:'Fraunces';font-variation-settings:"opsz" 60,"wght" 500;
+  font-style:italic;
+  font-size:26px;margin-bottom:20px;
+  color:var(--coral);
+}
+.bilingue p{font-size:16px;line-height:1.65;margin-bottom:12px}
+.bilingue strong{font-weight:600;color:var(--carvao)}
+
+/* ONDE */
+.onde{background:var(--osso);padding:96px 24px}
+.onde .head{text-align:center;margin-bottom:56px}
+.onde-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:32px;
+  max-width:1100px;margin:0 auto;
+}
+@media(max-width:760px){.onde-grid{grid-template-columns:1fr;text-align:center}}
+.onde-card{
+  border-top:3px solid var(--coral);
+  padding-top:24px;
+}
+.onde-card .label{
+  font-family:'Inter';
+  font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;
+  color:var(--coral);
+  margin-bottom:12px;
+}
+.onde-card .val{font-size:17px;line-height:1.6}
+.onde-card .val a{
+  border-bottom:1px solid rgba(42,37,32,.2);
+  transition:border-color .2s,color .2s;
+}
+.onde-card .val a:hover{border-color:var(--coral);color:var(--coral)}
+.onde-card .val .small{display:block;margin-top:8px;font-size:14px;color:var(--carvao-claro)}
+.onde .final{
+  margin-top:48px;
+  display:flex;gap:12px;justify-content:center;flex-wrap:wrap;
+}
+
+/* FOOTER */
+footer{
+  background:var(--carvao);color:var(--areia);
+  padding:48px 24px 32px;text-align:center;
+}
+footer .brand-foot{
+  font-family:'Fraunces';font-variation-settings:"opsz" 80,"wght" 500;
+  font-size:24px;margin-bottom:8px;
+}
+footer .brand-foot em{color:var(--coral);font-style:italic}
+footer .links{
+  margin-top:20px;display:flex;justify-content:center;gap:20px;flex-wrap:wrap;
+  font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;
+}
+footer .links a{opacity:.7;transition:opacity .2s,color .2s}
+footer .links a:hover{opacity:1;color:var(--coral)}
+footer .credit{margin-top:24px;font-size:10px;letter-spacing:.15em;text-transform:uppercase;opacity:.45}
+footer .credit a{border-bottom:1px solid rgba(244,235,217,.2)}
+
+/* WHATSAPP */
+.wa-float{
+  position:fixed;bottom:24px;right:24px;
+  width:60px;height:60px;
+  background:#25D366;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 8px 24px rgba(37,211,102,.4);
+  z-index:60;animation:pulse 2.4s ease-in-out infinite;
+}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+@keyframes pulse{0%,100%{box-shadow:0 8px 24px rgba(37,211,102,.4),0 0 0 0 rgba(37,211,102,.4)}50%{box-shadow:0 8px 24px rgba(37,211,102,.4),0 0 0 16px rgba(37,211,102,0)}}
+@media(prefers-reduced-motion:reduce){.wa-float{animation:none}}
+</style>
+</head>
+<body>
+
+<nav class="top">
+  <div class="row">
+    <a class="brand" href="#top">Cantinho da <em>Regina</em></a>
+    <div class="links">
+      <a href="#today">Hoje</a>
+      <a href="#menu">Ementa</a>
+      <a href="#terrace">O lugar</a>
+      <a href="#onde">Onde</a>
+    </div>
+  </div>
+</nav>
+
+<a id="top"></a>
+
+<section class="hero">
+  <div class="inner">
+    <div class="meta">
+      <span class="lang">PT · EN</span>
+      <a class="rating-link" href="https://www.google.com/maps/place/Cantinho+da+Regina/" target="_blank" rel="noopener">
+        <span class="stars">★★★★★</span>
+        <span class="rating-text">4,8 · 729 avaliações ↗</span>
+      </a>
+    </div>
+    <h1 class="display">Pequenos-almoços<br><em>com vista</em>.</h1>
+    <p class="subtitle">Breakfast and brunch by the sea.</p>
+    <p class="lead">Café caseiro em Sesimbra. Bolos feitos de manhã, opções vegan e sem glúten, e um terraço com vista para a praia. Aberto desde 2014.</p>
+    <div class="actions">
+      <a class="btn wa" href="https://wa.me/351212235182?text=Bom%20dia!%20Queria%20reservar%20mesa%20no%20terra%C3%A7o%20para%20___%20pessoas%2C%20no%20dia%20___%20%C3%A0s%20___.%20Obrigado!" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.4-.1-.6.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.4.1-.2 0-.3 0-.5s-.6-1.4-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2 0 1.3.9 2.5 1.1 2.7.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.1-.5-.3z"/><path d="M12 0C5.4 0 0 5.4 0 12c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.6c1.7 1 3.7 1.5 5.7 1.5h.1C18.6 23.9 24 18.5 24 12S18.6 0 12 0zm0 21.9h-.1c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.5 15.7 2 13.9 2 12 2 6.5 6.5 2 12 2s10 4.5 10 10-4.5 9.9-10 9.9z"/></svg>
+        Reservar mesa
+      </a>
+      <a class="btn outline" href="#menu">Ver a ementa</a>
+    </div>
+  </div>
+</section>
+
+<section class="today" id="today">
+  <div class="wrap">
+    <div class="head">
+      <div class="head-left">
+        <span class="hand">— esta semana —</span>
+        <h2 class="section-title">Os <em>specials</em></h2>
+      </div>
+      <p style="max-width:380px;font-style:italic;color:var(--carvao-claro);font-family:'Fraunces';font-variation-settings:'opsz' 14,'wght' 400">Mudam todas as semanas, conforme o que há no mercado. Today's specials change every week.</p>
+    </div>
+    <div class="specials">
+      <div class="special">
+        <div class="day">— Terça a Sexta —</div>
+        <h3>Tigela da Regina<span class="en">Regina's Bowl</span></h3>
+        <p>Iogurte de coco, frutos vermelhos, granola caseira, mel de Sesimbra. Vegan opcional.</p>
+        <div class="preco">
+          <span class="val">€9,50</span>
+          <div class="badges"><span class="badge">VG</span><span class="badge">GF</span></div>
+        </div>
+      </div>
+      <div class="special">
+        <div class="day">— Fim-de-semana —</div>
+        <h3>Brunch da Casa<span class="en">House Brunch</span></h3>
+        <p>Ovos mexidos, abacate, tomate cherry assado, pão caseiro de fermento. Bacon ou cogumelos.</p>
+        <div class="preco">
+          <span class="val">€14,00</span>
+          <div class="badges"><span class="badge">VG opt.</span></div>
+        </div>
+      </div>
+      <div class="special">
+        <div class="day">— Todos os dias —</div>
+        <h3>Bolo do Dia<span class="en">Cake of the day</span></h3>
+        <p>De cenoura, alfarroba ou laranja-amêndoa. Sempre uma versão sem glúten. Pergunte qual o de hoje.</p>
+        <div class="preco">
+          <span class="val">€4,50</span>
+          <div class="badges"><span class="badge">GF opt.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">a ementa</span>
+      <h2 class="section-title" style="margin-top:12px">Servido <em>todo o dia</em></h2>
+    </div>
+    <div class="grid">
+      <div class="group">
+        <h3>Pequenos-almoços <span style="font-size:14px;opacity:.6">Breakfast</span></h3>
+        <div class="item">
+          <div class="nome">Tostas caseiras<em>com manteiga e doce, ou abacate e ovo</em></div>
+          <div class="preco">€5,50</div>
+        </div>
+        <div class="item">
+          <div class="nome">Panquecas<em>com mel ou frutos vermelhos</em></div>
+          <div class="preco">€7,00</div>
+        </div>
+        <div class="item">
+          <div class="nome">Granola caseira<em>com iogurte natural ou de coco</em></div>
+          <div class="preco">€6,50</div>
+        </div>
+        <div class="item">
+          <div class="nome">Ovos como quiser<em>mexidos, estrelados, à benedict</em></div>
+          <div class="preco">€7,50</div>
+        </div>
+      </div>
+      <div class="group">
+        <h3>Salgados <span style="font-size:14px;opacity:.6">Savoury</span></h3>
+        <div class="item">
+          <div class="nome">Sandes do dia<em>pão caseiro, recheios sazonais</em></div>
+          <div class="preco">€8,00</div>
+        </div>
+        <div class="item">
+          <div class="nome">Tábua mista<em>queijos, enchidos, azeitonas, pão</em></div>
+          <div class="preco">€16,00</div>
+        </div>
+        <div class="item">
+          <div class="nome">Sopa do dia<em>vegetariana, pergunte qual</em></div>
+          <div class="preco">€4,50</div>
+        </div>
+        <div class="item">
+          <div class="nome">Quiche do dia<em>com salada</em></div>
+          <div class="preco">€10,50</div>
+        </div>
+      </div>
+      <div class="group">
+        <h3>Doces <span style="font-size:14px;opacity:.6">Sweet</span></h3>
+        <div class="item">
+          <div class="nome">Bolo caseiro<em>fatia · ver vitrine</em></div>
+          <div class="preco">€4,50</div>
+        </div>
+        <div class="item">
+          <div class="nome">Tarte do dia<em>limão, maçã ou frutos vermelhos</em></div>
+          <div class="preco">€5,00</div>
+        </div>
+        <div class="item">
+          <div class="nome">Brownie vegan<em>com gelado de coco</em></div>
+          <div class="preco">€6,00</div>
+        </div>
+      </div>
+      <div class="group">
+        <h3>Bebidas <span style="font-size:14px;opacity:.6">Drinks</span></h3>
+        <div class="item">
+          <div class="nome">Café / descafeinado<em>espresso, americano, com leite</em></div>
+          <div class="preco">€1,40</div>
+        </div>
+        <div class="item">
+          <div class="nome">Chás selecionados<em>preto, verde, ervas, kombucha</em></div>
+          <div class="preco">€3,00</div>
+        </div>
+        <div class="item">
+          <div class="nome">Sumo natural do dia<em>laranja, beterraba, gengibre</em></div>
+          <div class="preco">€4,50</div>
+        </div>
+        <div class="item">
+          <div class="nome">Vinho ao copo<em>tinto, branco, rosé · da região</em></div>
+          <div class="preco">€3,50</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="terrace" id="terrace">
+  <div class="inner">
+    <div class="top">
+      <div>
+        <span class="eyebrow">Sesimbra · centro</span>
+        <h2 class="section-title" style="margin-top:14px">O terraço<br>com <em>vista</em>.</h2>
+      </div>
+      <div class="prose">
+        <p>Pequeno-almoço a olhar para a baía. Mesa cá fora quando o tempo deixa, sala com vista quando não deixa. Cabem dezasseis pessoas à vez.</p>
+        <p>Reservar é sempre boa ideia, sobretudo ao fim-de-semana e em Agosto. <em>Booking is always a good idea, especially on weekends and August.</em></p>
+      </div>
+    </div>
+    <div class="gallery">
+      <div class="pic"><img alt="Terraço com vista" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=70" loading="lazy"></div>
+      <div class="pic"><img alt="Brunch" src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=500&q=70" loading="lazy"></div>
+      <div class="pic"><img alt="Bolo caseiro" src="https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&w=500&q=70" loading="lazy"></div>
+      <div class="pic"><img alt="Café" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=500&q=70" loading="lazy"></div>
+      <div class="pic"><img alt="Praia Sesimbra" src="https://images.unsplash.com/photo-1601315379734-425e7cfb1ec5?auto=format&fit=crop&w=500&q=70" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="bilingue">
+  <div class="wrap">
+    <div class="grid">
+      <div class="col">
+        <span class="flag">Português</span>
+        <h3>Sobre o Cantinho</h3>
+        <p>A Regina abriu a casa em 2014 com a ideia simples de fazer um café onde tudo é feito de manhã. Os bolos saem do forno antes de abrir, o pão é de fermento natural, a granola é caseira.</p>
+        <p>Há sempre <strong>opções vegan e sem glúten</strong>, e os menus vão mudando com a estação. Aceitam-se cartões e MB Way. Reservas pelo WhatsApp.</p>
+      </div>
+      <div class="col en">
+        <span class="flag">English</span>
+        <h3>About Cantinho</h3>
+        <p>Regina opened the café in 2014 with a simple idea: a place where everything is made fresh in the morning. Cakes come out of the oven before opening, the bread is sourdough, the granola is house-made.</p>
+        <p>There are always <strong>vegan and gluten-free options</strong>, and the menu changes with the season. Card and MB Way accepted. Bookings via WhatsApp.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="onde" id="onde">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">venha visitar · come visit</span>
+      <h2 class="section-title" style="margin-top:14px">Onde <em>estamos</em></h2>
+    </div>
+    <div class="onde-grid">
+      <div class="onde-card">
+        <div class="label">Morada · Address</div>
+        <div class="val">
+          Rua Heliodoro Salgado, 1G<br>
+          2970-760 Sesimbra<br><br>
+          <a href="https://www.google.com/maps/place/Cantinho+da+Regina/" target="_blank" rel="noopener">Abrir no Google Maps →</a><br>
+          <a href="https://www.google.com/maps/dir/?api=1&destination=Cantinho+da+Regina+Sesimbra" target="_blank" rel="noopener">Get directions →</a>
+        </div>
+      </div>
+      <div class="onde-card">
+        <div class="label">Horário · Hours</div>
+        <div class="val">
+          Terça a Domingo<br>
+          09h00 — 18h00<br>
+          <span class="small">Encerrado à Segunda<br>Closed on Monday</span>
+        </div>
+      </div>
+      <div class="onde-card">
+        <div class="label">Reservas · Bookings</div>
+        <div class="val">
+          <a href="tel:+351212235182">+351 21 223 5182</a><br>
+          <a href="https://wa.me/351212235182" target="_blank" rel="noopener">WhatsApp →</a><br>
+          <span class="small">Cartão, MB Way, dinheiro<br>Card, MB Way, cash</span>
+        </div>
+      </div>
+    </div>
+    <div class="final">
+      <a class="btn wa" href="https://wa.me/351212235182?text=Bom%20dia!%20Queria%20reservar%20mesa%20para%20___%20pessoas%2C%20no%20dia%20___%20%C3%A0s%20___.%20Obrigado!" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.4-.1-.6.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.4.1-.2 0-.3 0-.5s-.6-1.4-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2 0 1.3.9 2.5 1.1 2.7.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.1-.5-.3z"/><path d="M12 0C5.4 0 0 5.4 0 12c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.6c1.7 1 3.7 1.5 5.7 1.5h.1C18.6 23.9 24 18.5 24 12S18.6 0 12 0zm0 21.9h-.1c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.5 15.7 2 13.9 2 12 2 6.5 6.5 2 12 2s10 4.5 10 10-4.5 9.9-10 9.9z"/></svg>
+        Reservar pelo WhatsApp
+      </a>
+      <a class="btn outline" href="tel:+351212235182">+351 21 223 5182</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="brand-foot">Cantinho da <em>Regina</em></div>
+  <div style="opacity:.65;font-size:14px">Sesimbra · Rua Heliodoro Salgado, 1G</div>
+  <div class="links">
+    <a href="tel:+351212235182">Telefone</a>
+    <a href="https://wa.me/351212235182" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="https://www.google.com/maps/place/Cantinho+da+Regina/" target="_blank" rel="noopener">Maps</a>
+    <a href="#menu">Ementa</a>
+  </div>
+  <div class="credit">
+    Demo · Site por <a href="https://efeito.digital" target="_blank" rel="noopener">Efeito Digital</a>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/351212235182?text=Bom%20dia!%20Queria%20reservar%20mesa." target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.4-.1-.6.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.4.1-.2 0-.3 0-.5s-.6-1.4-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2 0 1.3.9 2.5 1.1 2.7.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.1-.5-.3z"/><path d="M12 0C5.4 0 0 5.4 0 12c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.6c1.7 1 3.7 1.5 5.7 1.5h.1C18.6 23.9 24 18.5 24 12S18.6 0 12 0zm0 21.9h-.1c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.5 15.7 2 13.9 2 12 2 6.5 6.5 2 12 2s10 4.5 10 10-4.5 9.9-10 9.9z"/></svg>
+</a>
+
+</body>
+</html>
